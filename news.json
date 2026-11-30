@@ -1,12 +1,102 @@
 [
   {
+    "title": "Anthropic 的克劳德发现了密码学的重大突破，但研究人员表示比特币和以太坊是安全的",
+    "original_title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+    "published": "Mon, 30 Nov 2026 20:38:01 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "Localhost 提出的比特币钱包抗量子签名",
+    "original_title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+    "published": "Mon, 30 Nov 2026 17:02:15 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "特朗普支持的 World Liberty 削减了 1.12 亿美元债务，而其他加密货币贷款机构却难以提取现金",
+    "original_title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+    "published": "Mon, 30 Nov 2026 16:50:00 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "马来西亚首个现货比特币 ETF 为散户投资者提供符合伊斯兰教法的买入方式",
+    "original_title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+    "published": "Mon, 30 Nov 2026 15:25:16 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "加密货币为整个拉丁美洲的日常支付提供动力，而且经常在用户不知情的情况下进行",
+    "original_title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+    "published": "Mon, 30 Nov 2026 15:08:11 +0000",
+    "sentiment": "市场",
+    "score": 4
+  },
+  {
+    "title": "购买 15,000 BTC 几个月后，币安的应急基金已经耗尽比特币",
+    "original_title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+    "published": "Mon, 30 Nov 2026 13:11:34 +0000",
+    "sentiment": "市场",
+    "score": 5
+  },
+  {
+    "title": "Strategy 退出 MSCI 指数可能会打压比特币价格",
+    "original_title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+    "published": "Mon, 30 Nov 2026 12:37:47 +0000",
+    "sentiment": "市场",
+    "score": 6
+  },
+  {
+    "title": "实时更新：比特币 11 月收盘接近低点，下跌近 25%",
+    "original_title": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+    "published": "Mon, 30 Nov 2026 12:10:44 +0000",
+    "sentiment": "市场",
+    "score": 7
+  },
+  {
+    "title": "比特币即将迎来 2022 年 6 月以来最糟糕的一个月",
+    "original_title": "Bitcoin on course to close worst month since June 2022",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+    "published": "Mon, 30 Nov 2026 11:30:00 +0000",
+    "sentiment": "市场",
+    "score": 8
+  },
+  {
+    "title": "美国就业、策略退出 MSCI、纳斯达克延长营业时间：加密货币周即将到来",
+    "original_title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+    "published": "Mon, 30 Nov 2026 09:59:46 +0000",
+    "sentiment": "市场",
+    "score": 9
+  },
+  {
     "title": "人工智能反弹提振亚洲股市，比特币跌至 59,000 美元",
     "original_title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
     "published": "Mon, 30 Nov 2026 04:15:23 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 10
   },
   {
     "title": "拉脱维亚金融情报机构称，俄罗斯的加密货币转向表明，随着逃避网络的发展，制裁正在发挥作用",
@@ -15,7 +105,7 @@
     "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
     "published": "Sun, 29 Nov 2026 22:37:00 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 11
   },
   {
     "title": "预测市场法庭的行动将需要一些时间：State of Crypto",
@@ -24,7 +114,7 @@
     "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
     "published": "Sun, 29 Nov 2026 22:22:44 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 12
   },
   {
     "title": "随着人工智能在加密领域取得突破的谣言四起，顶级密码学家组成审查小组",
@@ -33,7 +123,7 @@
     "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
     "published": "Sun, 29 Nov 2026 18:27:05 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 13
   },
   {
     "title": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
@@ -42,7 +132,7 @@
     "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
     "published": "Sun, 29 Nov 2026 12:43:57 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 14
   },
   {
     "title": "拉脱维亚央行推迟比特币储备计划，对代币化持谨慎态度",
@@ -51,97 +141,88 @@
     "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
     "published": "Sat, 28 Nov 2026 19:06:11 +0000",
     "sentiment": "市场",
-    "score": 5
-  },
-  {
-    "title": "Bitdeer 股价下跌 87%，Tether 增持 1000 万美元",
-    "original_title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-    "published": "Sat, 28 Nov 2026 16:01:54 +0000",
-    "sentiment": "市场",
-    "score": 6
-  },
-  {
-    "title": "比特币未能兑现：熊市让数字资产资深人士质疑比特币的价值",
-    "original_title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-    "published": "Sat, 28 Nov 2026 13:02:18 +0000",
-    "sentiment": "市场",
-    "score": 7
-  },
-  {
-    "title": "与特朗普相关的加密代币 WLFI 暴跌 50% 创历史新低",
-    "original_title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-    "published": "Sat, 28 Nov 2026 09:32:51 +0000",
-    "sentiment": "市场",
-    "score": 8
-  },
-  {
-    "title": "比特币“死亡十字”即将到来。这是前13之后发生的事情。",
-    "original_title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-    "published": "Fri, 27 Nov 2026 12:16:07 +0000",
-    "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "比特币有望结束七周连跌，同时落后于股市反弹",
-    "original_title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-    "published": "Fri, 27 Nov 2026 11:45:47 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "实时更新：比特币感恩节收益转瞬即逝",
-    "original_title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-    "published": "Fri, 27 Nov 2026 11:34:37 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "下任欧洲央行行长更青睐代币化银行存款，而非稳定币和比特币",
-    "original_title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-    "published": "Fri, 27 Nov 2026 11:22:42 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "巴西证券交易所与主要银行合作推出与实际挂钩的稳定币",
-    "original_title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-    "published": "Fri, 27 Nov 2026 10:51:27 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "Tether 可以在几分钟内冻结被盗的加密货币。收回它可能需要数年时间。",
-    "original_title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-    "published": "Fri, 27 Nov 2026 10:00:00 +0000",
-    "sentiment": "市场",
-    "score": 14
-  },
-  {
-    "title": "纳斯达克期货延续周三反弹，比特币突破 61,000 美元",
-    "original_title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-    "published": "Fri, 27 Nov 2026 09:49:55 +0000",
-    "sentiment": "市场",
     "score": 15
+  },
+  {
+    "title": "Mercado Bitcoin 在遭受 4900 万美元黑客攻击后恢复了更多交易服务",
+    "original_title": "Mercado Bitcoin restores more trading services after $49M hack",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 22:37:43 +0000",
+    "sentiment": "市场",
+    "score": 16
+  },
+  {
+    "title": "XRP Ledger 的代币化基金市场年增长 10 倍，由信贷基金引领",
+    "original_title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 19:26:45 +0000",
+    "sentiment": "市场",
+    "score": 17
+  },
+  {
+    "title": "Anthropic 重回 100 美元，比特币错过了科技股反弹",
+    "original_title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 17:12:32 +0000",
+    "sentiment": "市场",
+    "score": 18
+  },
+  {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 14:00:00 +0000",
+    "sentiment": "市场",
+    "score": 19
+  },
+  {
+    "title": "策略在 MSCI 指数移除之前买入 1,195 比特币",
+    "original_title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 13:21:58 +0000",
+    "sentiment": "市场",
+    "score": 20
+  },
+  {
+    "title": "币安新增 1,000 多种香港上市股票和 ETF 交易",
+    "original_title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 13:07:10 +0000",
+    "sentiment": "市场",
+    "score": 21
+  },
+  {
+    "title": "2025 年和 2026 年，YZi Labs 在机器人技术方面的投资将超过加密货币",
+    "original_title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 11:16:39 +0000",
+    "sentiment": "市场",
+    "score": 22
+  },
+  {
+    "title": "2018 年以来最糟糕的 11 月：本周比特币需要了解的三件事",
+    "original_title": "Worst November since 2018: Three things to know in Bitcoin this week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 10:19:57 +0000",
+    "sentiment": "市场",
+    "score": 23
+  },
+  {
+    "title": "法国参议院推进 2027 年预算并提议提高加密货币罚款",
+    "original_title": "French Senate advances 2027 budget with higher proposed crypto fines",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 30 Nov 2026 09:56:39 +0000",
+    "sentiment": "市场",
+    "score": 24
   },
   {
     "title": "11 月最后一个交易日之前，比特币 ETF 资金流出接近 6B 美元",
@@ -150,16 +231,7 @@
     "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 09:09:56 +0000",
     "sentiment": "市场",
-    "score": 16
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 30 Nov 2026 06:00:00 +0000",
-    "sentiment": "市场",
-    "score": 17
+    "score": 25
   },
   {
     "title": "人择格突破报告，K 形加密货币复苏：Hodler’s Digest",
@@ -168,7 +240,7 @@
     "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 29 Nov 2026 23:10:47 +0000",
     "sentiment": "市场",
-    "score": 18
+    "score": 26
   },
   {
     "title": "马萨诸塞州加密货币 ATM 亭可能面临一月份的最后期限：报告",
@@ -177,60 +249,6 @@
     "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 29 Nov 2026 13:18:00 +0000",
     "sentiment": "市场",
-    "score": 19
-  },
-  {
-    "title": "东盟+3同意探索加密支付合作倡议",
-    "original_title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sat, 28 Nov 2026 10:31:00 +0000",
-    "sentiment": "市场",
-    "score": 20
-  },
-  {
-    "title": "富兰克林邓普顿在加密指数 ETF 中为 HYPE 腾出空间",
-    "original_title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 27 Nov 2026 21:15:29 +0000",
-    "sentiment": "市场",
-    "score": 21
-  },
-  {
-    "title": "尽管利润缓冲缩小，比特币鲸鱼仍涌入比特币",
-    "original_title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 27 Nov 2026 19:23:00 +0000",
-    "sentiment": "市场",
-    "score": 22
-  },
-  {
-    "title": "随着 Anthropic 加入科技股反弹行列，比特币价格跌破 5.9 万美元",
-    "original_title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 27 Nov 2026 16:48:51 +0000",
-    "sentiment": "市场",
-    "score": 23
-  },
-  {
-    "title": "巴西证券交易所将稳定币的推出推迟至 2027 年",
-    "original_title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 27 Nov 2026 12:39:54 +0000",
-    "sentiment": "市场",
-    "score": 24
-  },
-  {
-    "title": "奥地利监管的加密货币公司报告上半年交易量为 20.4B 欧元",
-    "original_title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 27 Nov 2026 12:20:00 +0000",
-    "sentiment": "市场",
-    "score": 25
+    "score": 27
   }
 ]
