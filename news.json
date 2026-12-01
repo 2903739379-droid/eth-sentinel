@@ -1,12 +1,48 @@
 [
   {
+    "title": "俄罗斯禁止来自“不友好”国家的投资者购买加密货币六个月",
+    "original_title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+    "published": "Tue, 01 Dec 2026 10:46:47 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "WisdomTree 获得英国监管机构批准作为注册加密货币提供商运营",
+    "original_title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+    "published": "Tue, 01 Dec 2026 09:56:03 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "Anthropic 的加密恐慌证明是理论上的，比特币重回 61,000 美元，Zcash 上涨 10%",
+    "original_title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+    "published": "Tue, 01 Dec 2026 06:35:42 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "特朗普媒体以其比特币借款 4.5 亿美元，以偿还用于购买 BTC 的债务",
+    "original_title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+    "published": "Tue, 01 Dec 2026 04:24:06 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
     "title": "Anthropic 的克劳德发现了密码学的重大突破，但研究人员表示比特币和以太坊是安全的",
     "original_title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
     "published": "Mon, 30 Nov 2026 20:38:01 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 4
   },
   {
     "title": "Localhost 提出的比特币钱包抗量子签名",
@@ -15,7 +51,7 @@
     "link": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
     "published": "Mon, 30 Nov 2026 17:02:15 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 5
   },
   {
     "title": "特朗普支持的 World Liberty 削减了 1.12 亿美元债务，而其他加密货币贷款机构却难以提取现金",
@@ -24,7 +60,7 @@
     "link": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
     "published": "Mon, 30 Nov 2026 16:50:00 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 6
   },
   {
     "title": "马来西亚首个现货比特币 ETF 为散户投资者提供符合伊斯兰教法的买入方式",
@@ -33,7 +69,7 @@
     "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
     "published": "Mon, 30 Nov 2026 15:25:16 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 7
   },
   {
     "title": "加密货币为整个拉丁美洲的日常支付提供动力，而且经常在用户不知情的情况下进行",
@@ -42,7 +78,7 @@
     "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
     "published": "Mon, 30 Nov 2026 15:08:11 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 8
   },
   {
     "title": "购买 15,000 BTC 几个月后，币安的应急基金已经耗尽比特币",
@@ -51,7 +87,7 @@
     "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
     "published": "Mon, 30 Nov 2026 13:11:34 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 9
   },
   {
     "title": "Strategy 退出 MSCI 指数可能会打压比特币价格",
@@ -60,7 +96,7 @@
     "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
     "published": "Mon, 30 Nov 2026 12:37:47 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 10
   },
   {
     "title": "实时更新：比特币 11 月收盘接近低点，下跌近 25%",
@@ -69,7 +105,7 @@
     "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
     "published": "Mon, 30 Nov 2026 12:10:44 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 11
   },
   {
     "title": "比特币即将迎来 2022 年 6 月以来最糟糕的一个月",
@@ -78,7 +114,7 @@
     "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
     "published": "Mon, 30 Nov 2026 11:30:00 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 12
   },
   {
     "title": "美国就业、策略退出 MSCI、纳斯达克延长营业时间：加密货币周即将到来",
@@ -87,61 +123,61 @@
     "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
     "published": "Mon, 30 Nov 2026 09:59:46 +0000",
     "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "人工智能反弹提振亚洲股市，比特币跌至 59,000 美元",
-    "original_title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-    "published": "Mon, 30 Nov 2026 04:15:23 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "拉脱维亚金融情报机构称，俄罗斯的加密货币转向表明，随着逃避网络的发展，制裁正在发挥作用",
-    "original_title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-    "published": "Sun, 29 Nov 2026 22:37:00 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "预测市场法庭的行动将需要一些时间：State of Crypto",
-    "original_title": "Prediction market court moves will take some time: State of Crypto",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-    "published": "Sun, 29 Nov 2026 22:22:44 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "随着人工智能在加密领域取得突破的谣言四起，顶级密码学家组成审查小组",
-    "original_title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-    "published": "Sun, 29 Nov 2026 18:27:05 +0000",
-    "sentiment": "市场",
     "score": 13
   },
   {
-    "title": "币安创始人 CZ 抨击 Netflix FTX 节目《利他主义者》“极其虚假”",
-    "original_title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-    "published": "Sun, 29 Nov 2026 12:43:57 +0000",
+    "title": "比特币价格在经历 2022 年 6 月以来最严重月度跌幅后反弹至 6.1 万美元",
+    "original_title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 01 Dec 2026 10:40:06 +0000",
     "sentiment": "市场",
     "score": 14
   },
   {
-    "title": "拉脱维亚央行推迟比特币储备计划，对代币化持谨慎态度",
-    "original_title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-    "published": "Sat, 28 Nov 2026 19:06:11 +0000",
+    "title": "法国银行 1.33 亿美元的黑客攻击是 11 月份与加密货币相关的盗窃案中最多的：PeckShield",
+    "original_title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 01 Dec 2026 09:49:59 +0000",
     "sentiment": "市场",
     "score": 15
+  },
+  {
+    "title": "比特币 ETF 创下有记录以来最差月度，资金流出 $6.2B",
+    "original_title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 01 Dec 2026 08:49:40 +0000",
+    "sentiment": "市场",
+    "score": 16
+  },
+  {
+    "title": "特朗普媒体以比特币借款 4.5 亿美元用于偿还可转换债务",
+    "original_title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 01 Dec 2026 08:25:07 +0000",
+    "sentiment": "市场",
+    "score": 17
+  },
+  {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 01 Dec 2026 06:00:00 +0000",
+    "sentiment": "市场",
+    "score": 18
+  },
+  {
+    "title": "加密货币交易所在冷存储之外持有 13.9B 美元的比特币：CryptoQuant",
+    "original_title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 01 Dec 2026 04:30:35 +0000",
+    "sentiment": "市场",
+    "score": 19
   },
   {
     "title": "Mercado Bitcoin 在遭受 4900 万美元黑客攻击后恢复了更多交易服务",
@@ -150,7 +186,7 @@
     "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 22:37:43 +0000",
     "sentiment": "市场",
-    "score": 16
+    "score": 20
   },
   {
     "title": "XRP Ledger 的代币化基金市场年增长 10 倍，由信贷基金引领",
@@ -159,7 +195,7 @@
     "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 19:26:45 +0000",
     "sentiment": "市场",
-    "score": 17
+    "score": 21
   },
   {
     "title": "Anthropic 重回 100 美元，比特币错过了科技股反弹",
@@ -168,16 +204,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 17:12:32 +0000",
     "sentiment": "市场",
-    "score": 18
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 30 Nov 2026 14:00:00 +0000",
-    "sentiment": "市场",
-    "score": 19
+    "score": 22
   },
   {
     "title": "策略在 MSCI 指数移除之前买入 1,195 比特币",
@@ -186,7 +213,7 @@
     "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 13:21:58 +0000",
     "sentiment": "市场",
-    "score": 20
+    "score": 23
   },
   {
     "title": "币安新增 1,000 多种香港上市股票和 ETF 交易",
@@ -195,7 +222,7 @@
     "link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 13:07:10 +0000",
     "sentiment": "市场",
-    "score": 21
+    "score": 24
   },
   {
     "title": "2025 年和 2026 年，YZi Labs 在机器人技术方面的投资将超过加密货币",
@@ -204,7 +231,7 @@
     "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 11:16:39 +0000",
     "sentiment": "市场",
-    "score": 22
+    "score": 25
   },
   {
     "title": "2018 年以来最糟糕的 11 月：本周比特币需要了解的三件事",
@@ -213,42 +240,6 @@
     "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 30 Nov 2026 10:19:57 +0000",
     "sentiment": "市场",
-    "score": 23
-  },
-  {
-    "title": "法国参议院推进 2027 年预算并提议提高加密货币罚款",
-    "original_title": "French Senate advances 2027 budget with higher proposed crypto fines",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 30 Nov 2026 09:56:39 +0000",
-    "sentiment": "市场",
-    "score": 24
-  },
-  {
-    "title": "11 月最后一个交易日之前，比特币 ETF 资金流出接近 6B 美元",
-    "original_title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 30 Nov 2026 09:09:56 +0000",
-    "sentiment": "市场",
-    "score": 25
-  },
-  {
-    "title": "人择格突破报告，K 形加密货币复苏：Hodler’s Digest",
-    "original_title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 29 Nov 2026 23:10:47 +0000",
-    "sentiment": "市场",
     "score": 26
-  },
-  {
-    "title": "马萨诸塞州加密货币 ATM 亭可能面临一月份的最后期限：报告",
-    "original_title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 29 Nov 2026 13:18:00 +0000",
-    "sentiment": "市场",
-    "score": 27
   }
 ]
