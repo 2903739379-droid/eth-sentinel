@@ -1,10 +1,10 @@
 [
   {
-    "title": "Espresso 在抗量子比特币测试中平均达到 17 秒",
-    "original_title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+    "title": "为什么 Metaplanet 可能会出售比特币来回购其股票",
+    "original_title": "Why Metaplanet might sell Bitcoin to buy back its stock",
     "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 04 Dec 2026 16:00:00 +0000",
+    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 22:46:06 +0000",
     "sentiment": "市场",
     "score": 0
   },
@@ -13,9 +13,72 @@
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 04 Dec 2026 13:27:41 +0000",
+    "published": "Fri, 04 Dec 2026 22:28:34 +0000",
     "sentiment": "市场",
     "score": 1
+  },
+  {
+    "title": "“Memecoins 必须行走”，这样代币化的 RWA 才能运行：Solana 高管",
+    "original_title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 20:39:45 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "比特币交易流入达到 FTX 崩溃以来的最高水平",
+    "original_title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 20:15:03 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "Token Terminal 收购 Artemis 加密数据业务",
+    "original_title": "Token Terminal to acquire Artemis’ crypto data business",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 19:52:10 +0000",
+    "sentiment": "市场",
+    "score": 4
+  },
+  {
+    "title": "CFTC 对预测市场进行公共利益测试",
+    "original_title": "CFTC sets out public-interest test for prediction markets",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 17:48:49 +0000",
+    "sentiment": "市场",
+    "score": 5
+  },
+  {
+    "title": "美联储利率决定前，美国经济 11 月失去 6,000 个就业岗位",
+    "original_title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 17:18:57 +0000",
+    "sentiment": "市场",
+    "score": 6
+  },
+  {
+    "title": "比特币捍卫 5 万美元，因为股市忽视了英伟达困境导致的美国就业机会流失",
+    "original_title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 17:02:57 +0000",
+    "sentiment": "市场",
+    "score": 7
+  },
+  {
+    "title": "Espresso 在抗量子比特币测试中平均达到 17 秒",
+    "original_title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 04 Dec 2026 16:00:00 +0000",
+    "sentiment": "市场",
+    "score": 8
   },
   {
     "title": "贝莱德表示 L2 费用共享可能会提高以太坊价值的累积",
@@ -24,7 +87,7 @@
     "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 13:01:00 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 9
   },
   {
     "title": "在 Cloudflare 首席执行官发出加密货币警告后，Gemini 的目光转向了亚马逊",
@@ -33,7 +96,7 @@
     "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 12:38:40 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 10
   },
   {
     "title": "随着开发商承诺一月份的量子“提案”，比特币价格达到 5 万美元",
@@ -42,7 +105,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 10:54:21 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 11
   },
   {
     "title": "Metaplanet 放弃 10 万比特币目标，可能出售约 15% 的比特币",
@@ -51,7 +114,7 @@
     "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 07:52:32 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 12
   },
   {
     "title": "以太坊的下一个后量子测试将有 65,536 个验证者参与",
@@ -60,7 +123,7 @@
     "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 07:17:55 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 13
   },
   {
     "title": "中本聪时代的比特币觉醒在“加密战争模式”中达到了 2.9K BTC",
@@ -69,51 +132,6 @@
     "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 04:52:59 +0000",
     "sentiment": "市场",
-    "score": 7
-  },
-  {
-    "title": "Coinbase 宣布“红色代码”，因为量子恐惧可能重塑加密货币投资",
-    "original_title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 03 Dec 2026 21:09:19 +0000",
-    "sentiment": "市场",
-    "score": 8
-  },
-  {
-    "title": "由于人工智能安全担忧，网络安全股上涨，加密货币股票暴跌",
-    "original_title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 03 Dec 2026 18:49:01 +0000",
-    "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "特朗普媒体披露比特币贷款条款作为抛售压力抵押品",
-    "original_title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 03 Dec 2026 18:06:57 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "当稳定币到达牙买加时谁会得到报酬？",
-    "original_title": "Who gets paid when stablecoins reach Jamaica?",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 03 Dec 2026 17:21:49 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "分析师提出关键支撑位，比特币从 5.07 万美元低点反弹 8%",
-    "original_title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 03 Dec 2026 16:54:43 +0000",
-    "sentiment": "市场",
-    "score": 12
+    "score": 14
   }
 ]
