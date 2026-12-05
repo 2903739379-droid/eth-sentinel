@@ -1,12 +1,21 @@
 [
   {
-    "title": "布朗克斯男子因冒充 Coinbase 诈骗而被指控盗窃 600 万美元加密货币",
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 05 Dec 2026 14:31:00 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "布朗克斯男子因冒充 Coinbase 诈骗而被控盗窃 600 万美元加密货币",
     "original_title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sat, 05 Dec 2026 10:23:00 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 1
   },
   {
     "title": "特朗普媒体转移 2500 万美元用于支付比特币支持贷款的保证金追缴：报告",
@@ -15,7 +24,7 @@
     "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sat, 05 Dec 2026 07:46:00 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 2
   },
   {
     "title": "为什么 Metaplanet 可能会出售比特币来回购其股票",
@@ -23,15 +32,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 22:46:06 +0000",
-    "sentiment": "市场",
-    "score": 2
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 04 Dec 2026 22:28:34 +0000",
     "sentiment": "市场",
     "score": 3
   },
@@ -133,14 +133,5 @@
     "published": "Fri, 04 Dec 2026 07:52:32 +0000",
     "sentiment": "市场",
     "score": 14
-  },
-  {
-    "title": "以太坊的下一个后量子测试将有 65,536 个验证者参与",
-    "original_title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 04 Dec 2026 07:17:55 +0000",
-    "sentiment": "市场",
-    "score": 15
   }
 ]
