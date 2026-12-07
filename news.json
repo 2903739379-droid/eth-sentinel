@@ -1,12 +1,39 @@
 [
   {
+    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "original_title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 07 Dec 2026 00:57:00 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "original_title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sun, 06 Dec 2026 23:49:31 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "original_title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sun, 06 Dec 2026 23:18:18 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
     "title": "Here’s what happened in crypto today",
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 06 Dec 2026 14:20:00 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 3
   },
   {
     "title": "France’s DeFi liability proposal could leave platforms paying",
@@ -15,7 +42,7 @@
     "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 06 Dec 2026 14:00:00 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 4
   },
   {
     "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
@@ -24,7 +51,7 @@
     "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 06 Dec 2026 07:40:00 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 5
   },
   {
     "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -33,7 +60,7 @@
     "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sat, 05 Dec 2026 10:23:00 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 6
   },
   {
     "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -42,7 +69,7 @@
     "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sat, 05 Dec 2026 07:46:00 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 7
   },
   {
     "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -51,7 +78,7 @@
     "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 22:46:06 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 8
   },
   {
     "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
@@ -60,7 +87,7 @@
     "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 20:39:45 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 9
   },
   {
     "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
@@ -69,7 +96,7 @@
     "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 20:15:03 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 10
   },
   {
     "title": "Token Terminal to acquire Artemis’ crypto data business",
@@ -78,7 +105,7 @@
     "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 19:52:10 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 11
   },
   {
     "title": "CFTC sets out public-interest test for prediction markets",
@@ -87,7 +114,7 @@
     "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 17:48:49 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 12
   },
   {
     "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
@@ -96,7 +123,7 @@
     "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 17:18:57 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 13
   },
   {
     "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
@@ -105,24 +132,6 @@
     "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 04 Dec 2026 17:02:57 +0000",
     "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-    "original_title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 04 Dec 2026 16:00:00 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-    "original_title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 04 Dec 2026 13:01:00 +0000",
-    "sentiment": "市场",
-    "score": 13
+    "score": 14
   }
 ]
