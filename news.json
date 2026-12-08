@@ -1,12 +1,57 @@
 [
   {
+    "title": "Ionic Digital 以 1.75 亿美元的价格出售剩余比特币，为数据中心建设提供资金",
+    "original_title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 08 Dec 2026 07:43:49 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 08 Dec 2026 06:00:00 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "比特币 ETF 在量子升级期间能否满足赎回？",
+    "original_title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 08 Dec 2026 05:57:10 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "比特币开发者提出升级比特币密码学的高级设计",
+    "original_title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 08 Dec 2026 04:57:35 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "以太坊加密警告后，Tornado Cash 损失 4400 万美元",
+    "original_title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 08 Dec 2026 00:57:41 +0000",
+    "sentiment": "市场",
+    "score": 4
+  },
+  {
     "title": "市场低迷之际，比特币财务公司在策略上存在分歧",
     "original_title": "Bitcoin treasury firms split on strategy amid market downturn",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 22:18:21 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 5
   },
   {
     "title": "随着投资者权衡量子风险和美联储的决定，比特币重新站稳脚跟",
@@ -15,7 +60,7 @@
     "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 21:21:48 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 6
   },
   {
     "title": "贝莱德和富达支持保护比特币免受量子攻击的计划",
@@ -24,7 +69,7 @@
     "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 19:56:18 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 7
   },
   {
     "title": "SpaceX 合并谈判破裂后，特斯拉股价下跌，比特币徘徊在 5 万美元以下",
@@ -33,7 +78,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 17:17:35 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 8
   },
   {
     "title": "纽约证券交易所母公司 ICE 允许 USDC 作为加密货币期货的抵押品",
@@ -42,16 +87,7 @@
     "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 16:52:29 +0000",
     "sentiment": "市场",
-    "score": 4
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 07 Dec 2026 14:10:09 +0000",
-    "sentiment": "市场",
-    "score": 5
+    "score": 9
   },
   {
     "title": "尽管未实现损失达 24B 美元，策略仍买入 500 比特币",
@@ -60,7 +96,7 @@
     "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 13:29:45 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 10
   },
   {
     "title": "比特币的人工智能安全风险比量子威胁更难预测",
@@ -69,7 +105,7 @@
     "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 13:08:46 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 11
   },
   {
     "title": "随着早期矿工转移 7.14 亿美元，受量子影响的比特币供应量下降 3.7%",
@@ -78,7 +114,7 @@
     "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 11:38:28 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 12
   },
   {
     "title": "BTC 价格从 4.08 万美元低点反弹 19%：本周比特币需要了解的三件事",
@@ -87,51 +123,6 @@
     "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 07 Dec 2026 10:36:57 +0000",
     "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "由于量子和人工智能恐慌，比特币 ETF 资产一周暴跌 21%",
-    "original_title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 07 Dec 2026 08:40:22 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "BN254 解释：以太坊的警告对加密意味着什么",
-    "original_title": "BN254 explained: What Ethereum’s warning means for crypto",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 07 Dec 2026 06:00:11 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "美国国家安全局考虑限制人工智能密码学研究：路透社",
-    "original_title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 07 Dec 2026 00:57:00 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "EF 表示，Tornado Cash 背后的加密技术“不再可信”",
-    "original_title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 06 Dec 2026 23:49:31 +0000",
-    "sentiment": "市场",
     "score": 13
-  },
-  {
-    "title": "加密货币反击！ AI 是否发现了 NSA 的秘密后门？霍德勒文摘",
-    "original_title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 06 Dec 2026 23:18:18 +0000",
-    "sentiment": "市场",
-    "score": 14
   }
 ]
