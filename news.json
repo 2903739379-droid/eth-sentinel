@@ -1,137 +1,146 @@
 [
   {
-    "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+    "title": "预测市场、数字美元面临参议院国防法案的新限制",
+    "original_title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 18:21:30 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "华尔街已经拥有了加密货币想要的客户",
+    "original_title": "Wall Street already has the customers crypto wants",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 17:21:03 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "市场等待美联储利率决定，比特币重回 5 万美元",
+    "original_title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 16:27:50 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "Polymarket表示确保资金和承诺是首要筹款目标",
+    "original_title": "Polymarket says secured funds and pledges top fundraising target",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 14:41:15 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "谷歌研究人员的比特币量子攻击场景需要多达 37 台机器",
+    "original_title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 14:16:46 +0000",
+    "sentiment": "市场",
+    "score": 4
+  },
+  {
+    "title": "比特币向 PQAI 的竞赛：它会及时升级吗？",
+    "original_title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 13:30:00 +0000",
+    "sentiment": "市场",
+    "score": 5
+  },
+  {
+    "title": "监管机构辩论 DeFi 之际，以太坊基金会、比特矿场支持去中心化政策小组",
+    "original_title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 13:30:00 +0000",
+    "sentiment": "市场",
+    "score": 6
+  },
+  {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 13:24:23 +0000",
+    "sentiment": "市场",
+    "score": 7
+  },
+  {
+    "title": "比特币的实际价格下跌一个月后暴跌至 40,800 美元",
+    "original_title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 11:05:16 +0000",
+    "sentiment": "市场",
+    "score": 8
+  },
+  {
+    "title": "以太坊基金会宣布“战争模式”以快速推进量子安全",
+    "original_title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 08:56:39 +0000",
+    "sentiment": "市场",
+    "score": 9
+  },
+  {
+    "title": "比特币 ETF 在六周 $7.8B 资金流出后吸引了 $6.32 亿美元",
+    "original_title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 08:20:00 +0000",
+    "sentiment": "市场",
+    "score": 10
+  },
+  {
+    "title": "以太坊后量子测试网上线 18 小时后运行良好",
+    "original_title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 09 Dec 2026 05:44:07 +0000",
+    "sentiment": "市场",
+    "score": 11
+  },
+  {
+    "title": "Megaport 确认 5 台 Latitude.sh 服务器因加密货币盗窃索赔而遭到破坏",
     "original_title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 09 Dec 2026 03:20:41 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 12
   },
   {
-    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+    "title": "GameStop 在首次购买后不到 18 个月就清空了比特币持有量",
     "original_title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 08 Dec 2026 23:35:03 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 13
   },
   {
-    "title": "Here’s what happened in crypto today",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 22:34:51 +0000",
-    "sentiment": "市场",
-    "score": 2
-  },
-  {
-    "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
+    "title": "随着资金收紧，Nexo 计划在年底前完成两笔加密货币交易交易",
     "original_title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 08 Dec 2026 21:19:13 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 14
   },
   {
-    "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+    "title": "Tether 计划入股 Ethena Labs，以扩大其 DeFi 业务范围",
     "original_title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 08 Dec 2026 19:36:24 +0000",
     "sentiment": "市场",
-    "score": 4
-  },
-  {
-    "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-    "original_title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 18:14:25 +0000",
-    "sentiment": "市场",
-    "score": 5
-  },
-  {
-    "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-    "original_title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 17:01:59 +0000",
-    "sentiment": "市场",
-    "score": 6
-  },
-  {
-    "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-    "original_title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 16:18:59 +0000",
-    "sentiment": "市场",
-    "score": 7
-  },
-  {
-    "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-    "original_title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 15:43:28 +0000",
-    "sentiment": "市场",
-    "score": 8
-  },
-  {
-    "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-    "original_title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 15:29:27 +0000",
-    "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-    "original_title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 13:30:00 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-    "original_title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 12:33:11 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-    "original_title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 10:31:57 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-    "original_title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 10:03:06 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-    "original_title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 08 Dec 2026 08:31:57 +0000",
-    "sentiment": "市场",
-    "score": 14
+    "score": 15
   }
 ]
