@@ -1,12 +1,48 @@
 [
   {
+    "title": "报告称，欧洲央行考虑采用“加密敏捷性”保护适应性强的数字欧元",
+    "original_title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sat, 12 Dec 2026 06:44:00 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
     "title": "这是今天加密货币领域发生的事情",
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 11 Dec 2026 13:38:21 +0000",
+    "published": "Fri, 11 Dec 2026 21:57:21 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 1
+  },
+  {
+    "title": "美国立法者采取行动阻止 CFTC 的预测市场框架",
+    "original_title": "US lawmaker moves to block CFTC’s prediction market framework",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 11 Dec 2026 21:52:25 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "随着石油暴跌，科技股反弹，比特币有望达到 4.5 万美元",
+    "original_title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 11 Dec 2026 17:43:44 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "由于收购改变了策略，高盛废弃了比特币收益 ETF",
+    "original_title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 11 Dec 2026 17:05:44 +0000",
+    "sentiment": "市场",
+    "score": 4
   },
   {
     "title": "随着加密货币交易量接近一半，Robinhood 活动合约增长 117%",
@@ -15,7 +51,7 @@
     "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 11 Dec 2026 13:15:00 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 5
   },
   {
     "title": "Ledger 称比特币 Taproot 缺陷已于 11 月修复",
@@ -24,7 +60,7 @@
     "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 11 Dec 2026 11:52:08 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 6
   },
   {
     "title": "Blockchain.com 是尼日利亚 SEC 注册的首批加密货币交易所之一",
@@ -33,7 +69,7 @@
     "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 11 Dec 2026 10:02:35 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 7
   },
   {
     "title": "由于人工智能融资担忧打击亚洲股市，比特币扩大损失",
@@ -42,7 +78,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 11 Dec 2026 07:58:36 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 8
   },
   {
     "title": "三倍杠杆比特币 ETF 首日交易下跌 16.5%",
@@ -51,7 +87,7 @@
     "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 11 Dec 2026 00:55:47 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 9
   },
   {
     "title": "敦促 Ledger 用户因比特币 Taproot 缺陷更新设备",
@@ -60,7 +96,7 @@
     "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 11 Dec 2026 00:11:47 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 10
   },
   {
     "title": "Coinbase 设定一月份比特币量子安全升级的最后期限",
@@ -69,51 +105,6 @@
     "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 10 Dec 2026 21:29:16 +0000",
     "sentiment": "市场",
-    "score": 7
-  },
-  {
-    "title": "美国监管机构在民主党掌权之前推进加密货币规则",
-    "original_title": "US regulators push ahead with crypto rules before Democrats take control",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 10 Dec 2026 21:14:54 +0000",
-    "sentiment": "市场",
-    "score": 8
-  },
-  {
-    "title": "以太坊权衡大型验证者应对量子威胁的更大能力",
-    "original_title": "Ethereum weighs greater power for large validators to counter quantum threats",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 10 Dec 2026 20:52:35 +0000",
-    "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "AmericanFortress 为比特币推出免费量子护盾，但存在盲点",
-    "original_title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 10 Dec 2026 19:01:26 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "美国通胀率维持在 3.7%，对遭受重创的加密货币市场几乎没有缓解作用",
-    "original_title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 10 Dec 2026 17:30:39 +0000",
-    "sentiment": "市场",
     "score": 11
-  },
-  {
-    "title": "由于美国通胀数据和美联储前景打压市场，比特币跌至 4.7 万美元",
-    "original_title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 10 Dec 2026 16:45:07 +0000",
-    "sentiment": "市场",
-    "score": 12
   }
 ]
