@@ -1,12 +1,57 @@
 [
   {
+    "title": "随着投资者从 ETF 撤资 7.8 亿美元，比特币跌破 4.3 万美元",
+    "original_title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 16 Dec 2026 16:24:15 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
     "title": "这是今天加密货币领域发生的事情",
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 16 Dec 2026 05:54:59 +0000",
+    "published": "Wed, 16 Dec 2026 13:44:09 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 1
+  },
+  {
+    "title": "尽管有 150 万 ETH 退出队列，但以太坊质押仍保持不变：Figment",
+    "original_title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 16 Dec 2026 13:15:00 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "人工智能论文声称加密技术进步，不会对比特币构成直接威胁",
+    "original_title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 16 Dec 2026 13:05:34 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "策略承认STRC超发，为比特币低迷寻找现金",
+    "original_title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 16 Dec 2026 10:05:34 +0000",
+    "sentiment": "市场",
+    "score": 4
+  },
+  {
+    "title": "CryptoQuant 首席执行官表示，比特币可能触底至 4 万美元或跌至 3 万美元",
+    "original_title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 16 Dec 2026 08:43:09 +0000",
+    "sentiment": "市场",
+    "score": 5
   },
   {
     "title": "加密保险公司可以在下次续约时仔细审查后量子计划",
@@ -15,7 +60,7 @@
     "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 04:32:00 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 6
   },
   {
     "title": "Ava Labs 首席执行官否认在土耳其调查期间推动预测市场",
@@ -24,7 +69,7 @@
     "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 03:29:45 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 7
   },
   {
     "title": "以太坊开发者表示，急于使用量子安全钱包不值得冒险",
@@ -33,7 +78,7 @@
     "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 01:55:33 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 8
   },
   {
     "title": "比特币沉寂15年，正以创纪录的速度移动：Galaxy",
@@ -42,7 +87,7 @@
     "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 15 Dec 2026 22:02:20 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 9
   },
   {
     "title": "WisdomTree 获得 SEC 对代币化 ETF 股票的救济",
@@ -51,7 +96,7 @@
     "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 15 Dec 2026 21:47:40 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 10
   },
   {
     "title": "英格兰银行制定了英镑稳定币的最终条款",
@@ -60,7 +105,7 @@
     "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 15 Dec 2026 20:44:48 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 11
   },
   {
     "title": "以太坊测试更快的质押退出，价值 20 亿美元的 ETH 等待提取",
@@ -69,7 +114,7 @@
     "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 15 Dec 2026 19:10:43 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 12
   },
   {
     "title": "美国稳定币规则可能将 Circle 和 SoFi 推向国债",
@@ -78,7 +123,7 @@
     "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 15 Dec 2026 18:19:39 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 13
   },
   {
     "title": "比特币跌至 4.4 万美元，美国生产者价格跌幅低于预期",
@@ -87,7 +132,7 @@
     "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 15 Dec 2026 18:03:32 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 14
   },
   {
     "title": "Bybit首席执行官：人工智能上市可能会在6个月内从加密货币中吸走氧气",
@@ -96,42 +141,6 @@
     "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 15 Dec 2026 13:30:00 +0000",
     "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "Euroclear、法国央行在 $322B 市场推出代币化债务",
-    "original_title": "Euroclear, French central bank launch tokenized debt in $322B market",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 15 Dec 2026 11:39:06 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "欧盟监管机构敦促加密货币用户避免未经授权的提供商",
-    "original_title": "EU regulator urges crypto users to avoid unauthorized providers",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 15 Dec 2026 10:57:55 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "加密货币黑客在 2026 年以 9.6B 美元的盗窃记录打破了盗窃记录：CertiK",
-    "original_title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 15 Dec 2026 09:48:27 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "随着科技股抛售蔓延至亚洲，比特币跌破 4.5 万美元",
-    "original_title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 15 Dec 2026 07:49:13 +0000",
-    "sentiment": "市场",
-    "score": 14
+    "score": 15
   }
 ]
