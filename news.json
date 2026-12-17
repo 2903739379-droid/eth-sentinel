@@ -1,12 +1,48 @@
 [
   {
+    "title": "Fireblocks 声称其安全工具阻止了 5 亿美元的潜在加密货币盗窃",
+    "original_title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 17 Dec 2026 12:30:46 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "Solana 联合创始人预计 2027 年第一季度实现抗量子区块终结",
+    "original_title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 17 Dec 2026 11:39:11 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "欧盟通过针对加密货币公司的第 22 项俄罗斯制裁方案",
+    "original_title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 17 Dec 2026 10:51:54 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "中美芯片乐观情绪推动科技股上涨，比特币重回 4.5 万美元",
+    "original_title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 17 Dec 2026 08:17:35 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
     "title": "这是今天加密货币领域发生的事情",
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 06:00:00 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 4
   },
   {
     "title": "SEC 工作人员称某些 DeFi 借贷活动不需要注册",
@@ -15,7 +51,7 @@
     "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 00:44:15 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 5
   },
   {
     "title": "Robinhood 加入寻求美国国家银行牌照的加密货币公司",
@@ -24,7 +60,7 @@
     "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 23:54:23 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 6
   },
   {
     "title": "施瓦布策略师：随着人工智能经济的转变，比特币挖矿可能会卷土重来",
@@ -33,7 +69,7 @@
     "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 21:44:46 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 7
   },
   {
     "title": "随着加密货币平台的发展，商品市场在 24/7 交易中出现分裂",
@@ -42,7 +78,7 @@
     "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 21:19:53 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 8
   },
   {
     "title": "Gemini 寻求筹集 5000 万美元债务，并暗示潜在的比特币销售",
@@ -51,7 +87,7 @@
     "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 18:54:11 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 9
   },
   {
     "title": "荷兰参议院通过税收改革，对加密货币征收未实现利得税",
@@ -60,7 +96,7 @@
     "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 18:17:25 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 10
   },
   {
     "title": "随着投资者从 ETF 撤资 7.8 亿美元，比特币跌破 4.3 万美元",
@@ -69,7 +105,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 16:24:15 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 11
   },
   {
     "title": "尽管有 150 万 ETH 退出队列，但以太坊质押仍保持不变：Figment",
@@ -78,7 +114,7 @@
     "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 13:15:00 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 12
   },
   {
     "title": "人工智能论文声称加密技术进步，不会对比特币构成直接威胁",
@@ -87,7 +123,7 @@
     "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 13:05:34 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 13
   },
   {
     "title": "策略承认STRC超发，为比特币低迷寻找现金",
@@ -96,7 +132,7 @@
     "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 10:05:34 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 14
   },
   {
     "title": "CryptoQuant 首席执行官表示，比特币可能触底至 4 万美元或跌至 3 万美元",
@@ -104,42 +140,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 16 Dec 2026 08:43:09 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "加密保险公司可以在下次续约时仔细审查后量子计划",
-    "original_title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 16 Dec 2026 04:32:00 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "Ava Labs 首席执行官否认在土耳其调查期间推动预测市场",
-    "original_title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 16 Dec 2026 03:29:45 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "以太坊开发者表示，急于使用量子安全钱包不值得冒险",
-    "original_title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 16 Dec 2026 01:55:33 +0000",
-    "sentiment": "市场",
-    "score": 14
-  },
-  {
-    "title": "比特币沉寂15年，正以创纪录的速度移动：Galaxy",
-    "original_title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 15 Dec 2026 22:02:20 +0000",
     "sentiment": "市场",
     "score": 15
   }
