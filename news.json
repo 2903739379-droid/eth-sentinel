@@ -1,21 +1,39 @@
 [
   {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 21:58:56 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "德克萨斯州对比特币矿工、人工智能数据中心采用新的电网费用",
+    "original_title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 21:09:22 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "法国议会通过2027年预算，不含稳定币互换税",
+    "original_title": "French Parliament passes 2027 budget without stablecoin swap tax",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 20:49:01 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
     "title": "日本加息至 31 年来新高，比特币重回 4.5 万美元",
     "original_title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 17:40:44 +0000",
     "sentiment": "市场",
-    "score": 0
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 18 Dec 2026 14:43:56 +0000",
-    "sentiment": "市场",
-    "score": 1
+    "score": 3
   },
   {
     "title": "Bitget 获得迪拜现货和保证金加密货币交易许可证",
@@ -24,7 +42,7 @@
     "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 14:35:31 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 4
   },
   {
     "title": "Aave 考虑出资 5300 万美元，以清除以太坊上的 Kelp 债务",
@@ -33,7 +51,7 @@
     "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 12:00:07 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 5
   },
   {
     "title": "比特币开发商推出“Waystone”以保护比特币免受量子盗窃",
@@ -42,7 +60,7 @@
     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 09:54:19 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 6
   },
   {
     "title": "随着比特币跌破 4.5 万美元，以太坊从 USDT 手中夺回第二位",
@@ -51,7 +69,7 @@
     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 07:24:15 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 7
   },
   {
     "title": "加密货币公司为以太坊量子升级提供了灵活性",
@@ -60,7 +78,7 @@
     "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 04:43:46 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 8
   },
   {
     "title": "朝鲜黑客斩获创纪录的 80 亿美元，人工智能 IPO 可能冲击加密货币：亚洲快报",
@@ -69,7 +87,7 @@
     "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 22:02:28 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 9
   },
   {
     "title": "日本大型银行即将获得稳定币交易批准：报告",
@@ -78,7 +96,7 @@
     "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 20:55:43 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 10
   },
   {
     "title": "标准普尔将以太坊列为 DeFi 贷款风险最低的公司，领先于 Solana 和 Base",
@@ -87,51 +105,6 @@
     "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 20:05:06 +0000",
     "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "俄罗斯和巴西采取行动缩小加密货币监管差距",
-    "original_title": "Russia, Brazil move to close gaps in crypto regulation",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 17 Dec 2026 18:45:33 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "随着科技股上涨、欧洲央行加息，比特币维持在 4.5 万美元以上",
-    "original_title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 17 Dec 2026 17:35:38 +0000",
-    "sentiment": "市场",
     "score": 11
-  },
-  {
-    "title": "随着民主党占领国会，加密货币游说团体重置了华盛顿战略",
-    "original_title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 17 Dec 2026 17:12:06 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "随着人工智能重塑安全威胁，2026 年加密货币盗窃将达到创纪录的 100 亿美元：Chainaanalysis",
-    "original_title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 17 Dec 2026 14:00:00 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "在美国数十亿美元资金外流后，加密 ETF 面临 2027 年复苏的不确定性",
-    "original_title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 17 Dec 2026 13:13:17 +0000",
-    "sentiment": "市场",
-    "score": 14
   }
 ]
