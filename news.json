@@ -1,12 +1,39 @@
 [
   {
+    "title": "日本加息至 31 年来新高，比特币重回 4.5 万美元",
+    "original_title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 17:40:44 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 14:43:56 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "Bitget 获得迪拜现货和保证金加密货币交易许可证",
+    "original_title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 18 Dec 2026 14:35:31 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
     "title": "Aave 考虑出资 5300 万美元，以清除以太坊上的 Kelp 债务",
     "original_title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 12:00:07 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 3
   },
   {
     "title": "比特币开发商推出“Waystone”以保护比特币免受量子盗窃",
@@ -15,7 +42,7 @@
     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 09:54:19 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 4
   },
   {
     "title": "随着比特币跌破 4.5 万美元，以太坊从 USDT 手中夺回第二位",
@@ -24,16 +51,7 @@
     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 07:24:15 +0000",
     "sentiment": "市场",
-    "score": 2
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 18 Dec 2026 06:00:00 +0000",
-    "sentiment": "市场",
-    "score": 3
+    "score": 5
   },
   {
     "title": "加密货币公司为以太坊量子升级提供了灵活性",
@@ -42,7 +60,7 @@
     "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 04:43:46 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 6
   },
   {
     "title": "朝鲜黑客斩获创纪录的 80 亿美元，人工智能 IPO 可能冲击加密货币：亚洲快报",
@@ -51,7 +69,7 @@
     "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 22:02:28 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 7
   },
   {
     "title": "日本大型银行即将获得稳定币交易批准：报告",
@@ -60,16 +78,16 @@
     "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 20:55:43 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 8
   },
   {
-    "title": "标准普尔将以太坊列为 DeFi 贷款风险最低的企业，领先于 Solana 和 Base",
+    "title": "标准普尔将以太坊列为 DeFi 贷款风险最低的公司，领先于 Solana 和 Base",
     "original_title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 20:05:06 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 9
   },
   {
     "title": "俄罗斯和巴西采取行动缩小加密货币监管差距",
@@ -78,7 +96,7 @@
     "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 18:45:33 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 10
   },
   {
     "title": "随着科技股上涨、欧洲央行加息，比特币维持在 4.5 万美元以上",
@@ -87,7 +105,7 @@
     "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 17:35:38 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 11
   },
   {
     "title": "随着民主党占领国会，加密货币游说团体重置了华盛顿战略",
@@ -96,7 +114,7 @@
     "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 17:12:06 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 12
   },
   {
     "title": "随着人工智能重塑安全威胁，2026 年加密货币盗窃将达到创纪录的 100 亿美元：Chainaanalysis",
@@ -105,7 +123,7 @@
     "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 14:00:00 +0000",
     "sentiment": "市场",
-    "score": 11
+    "score": 13
   },
   {
     "title": "在美国数十亿美元资金外流后，加密 ETF 面临 2027 年复苏的不确定性",
@@ -113,24 +131,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 17 Dec 2026 13:13:17 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "Fireblocks 声称其安全工具阻止了 5 亿美元的潜在加密货币盗窃",
-    "original_title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 17 Dec 2026 12:30:46 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "Solana 联合创始人预计 2027 年第一季度实现抗量子区块终结",
-    "original_title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 17 Dec 2026 11:39:11 +0000",
     "sentiment": "市场",
     "score": 14
   }
