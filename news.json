@@ -1,12 +1,21 @@
 [
   {
+    "title": "Hodler’s Digest 2026：人工智能启示录，比特币周期被证明是正确的，特朗普胜过一切",
+    "original_title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Sun, 20 Dec 2026 19:00:00 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
     "title": "这是今天加密货币领域发生的事情",
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 20 Dec 2026 12:15:00 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 1
   },
   {
     "title": "到 2027 年，以太坊钱包应该是量子安全的，无需转移资金",
@@ -15,7 +24,7 @@
     "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 20 Dec 2026 09:05:00 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 2
   },
   {
     "title": "韩国加密货币投资者在临近退休时感到量子焦虑：报告",
@@ -24,7 +33,7 @@
     "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 20 Dec 2026 07:43:00 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 3
   },
   {
     "title": "德克萨斯州对比特币矿工、人工智能数据中心采用新的电网费用",
@@ -33,16 +42,16 @@
     "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 21:09:22 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 4
   },
   {
-    "title": "法国议会通过2027年预算，不征收稳定币互换税",
+    "title": "法国议会通过2027年预算，不含稳定币互换税",
     "original_title": "French Parliament passes 2027 budget without stablecoin swap tax",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 20:49:01 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 5
   },
   {
     "title": "日本加息至 31 年来新高，比特币重回 4.5 万美元",
@@ -51,16 +60,16 @@
     "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 17:40:44 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 6
   },
   {
-    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "title": "Bitget 获得迪拜现货和保证金加密货币交易许可证",
     "original_title": "Bitget secures Dubai license for spot and margin crypto trading",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 14:35:31 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 7
   },
   {
     "title": "Aave 考虑出资 5300 万美元，以清除以太坊上的 Kelp 债务",
@@ -69,16 +78,16 @@
     "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 12:00:07 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 8
   },
   {
-    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+    "title": "比特币开发商推出“Waystone”以保护比特币免受量子盗窃",
     "original_title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 09:54:19 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 9
   },
   {
     "title": "随着比特币跌破 4.5 万美元，以太坊从 USDT 手中夺回第二位",
@@ -87,7 +96,7 @@
     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 07:24:15 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 10
   },
   {
     "title": "加密货币公司为以太坊量子升级提供了灵活性",
@@ -96,6 +105,6 @@
     "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 04:43:46 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 11
   }
 ]
