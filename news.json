@@ -1,19 +1,19 @@
 [
   {
-    "title": "比特币钱包提供商 Casa 在客户数据泄露后警告网络钓鱼",
-    "original_title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "title": "随着美国芯片账单影响亚洲股市下滑，比特币反弹至 4.5 万美元以上",
+    "original_title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
     "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 22 Dec 2026 00:25:54 +0000",
+    "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 22 Dec 2026 10:14:15 +0000",
     "sentiment": "市场",
     "score": 0
   },
   {
-    "title": "随着欧洲央行标记人工智能和加密货币风险，欧洲银行网络事件翻倍",
-    "original_title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "title": "随着比特币资金流出恢复，以太坊 ETF 连续三天流入",
+    "original_title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
     "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 23:08:15 +0000",
+    "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 22 Dec 2026 09:27:56 +0000",
     "sentiment": "市场",
     "score": 1
   },
@@ -22,9 +22,27 @@
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 22:20:25 +0000",
+    "published": "Tue, 22 Dec 2026 06:00:00 +0000",
     "sentiment": "市场",
     "score": 2
+  },
+  {
+    "title": "比特币钱包提供商 Casa 在客户数据泄露后警告网络钓鱼",
+    "original_title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 22 Dec 2026 00:25:54 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "随着欧洲央行标记人工智能和加密货币风险，欧洲银行网络事件翻倍",
+    "original_title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 23:08:15 +0000",
+    "sentiment": "市场",
+    "score": 4
   },
   {
     "title": "美国国会通过法案禁止预测市场押注战争、死亡",
@@ -33,7 +51,7 @@
     "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 21 Dec 2026 21:40:33 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 5
   },
   {
     "title": "BlackRock、VanEck 基金在 Solana 代币风险评估中排名最高",
@@ -42,16 +60,16 @@
     "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 21 Dec 2026 19:25:26 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 6
   },
   {
-    "title": "尽管账面损失达 11B 美元，Bitmine 仍达到以太坊供应量的 5%",
+    "title": "尽管账面损失达 11B 美元，但 Bitmine 达到了 ETH 供应量的 5%",
     "original_title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 21 Dec 2026 18:26:41 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 7
   },
   {
     "title": "伊朗誓言打破美国海军封锁，比特币跌至 4.5 万美元",
@@ -60,7 +78,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 21 Dec 2026 17:42:56 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 8
   },
   {
     "title": "随着股票销售筹集 6.3 亿美元，策略将比特币购买量增加三倍至 1,500 BTC",
@@ -69,7 +87,7 @@
     "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 21 Dec 2026 13:28:07 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 9
   },
   {
     "title": "香港要求加密货币经纪商停止提款，除非他们符合保障措施",
@@ -78,7 +96,7 @@
     "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 21 Dec 2026 12:53:55 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 10
   },
   {
     "title": "Coinbase 与 Kakao Pay 合作开发韩元稳定币业务",
@@ -86,24 +104,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 21 Dec 2026 12:14:52 +0000",
-    "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "ETF 每周流出 9 亿美元，比特币跌破 4.6 万美元",
-    "original_title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 10:08:20 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "迈克尔塞勒认为“没有理由”强迫比特币持有者迁移",
-    "original_title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 03:52:03 +0000",
     "sentiment": "市场",
     "score": 11
   }
