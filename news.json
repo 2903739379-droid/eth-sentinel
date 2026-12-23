@@ -1,30 +1,39 @@
 [
   {
-    "title": "美国立法者敦促加密货币、银行在“无失败使命”中走向后量子",
-    "original_title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "title": "中国再次对比特币挖矿采取行动，这次的目标是钻机生产",
+    "original_title": "China takes another swing at Bitcoin mining, this time targets rig production",
     "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 23 Dec 2026 00:55:18 +0000",
+    "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 23 Dec 2026 09:00:17 +0000",
     "sentiment": "市场",
     "score": 0
-  },
-  {
-    "title": "热钱包事件后加密货币交易所 Paribu 停止提款",
-    "original_title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 22 Dec 2026 23:02:28 +0000",
-    "sentiment": "市场",
-    "score": 1
   },
   {
     "title": "这是今天加密货币领域发生的事情",
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 22 Dec 2026 22:41:22 +0000",
+    "published": "Wed, 23 Dec 2026 05:57:22 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "美国立法者敦促加密货币、银行在“无失败使命”中走向后量子",
+    "original_title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 23 Dec 2026 00:55:18 +0000",
     "sentiment": "市场",
     "score": 2
+  },
+  {
+    "title": "加密货币交易所 Paribu 弥补热钱包失窃造成的损失",
+    "original_title": "Crypto exchange Paribu to cover losses after hot wallet theft",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 22 Dec 2026 23:02:28 +0000",
+    "sentiment": "市场",
+    "score": 3
   },
   {
     "title": "随着加密货币交易放缓，Gemini 扩大预测市场业务",
@@ -33,7 +42,7 @@
     "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 20:29:20 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 4
   },
   {
     "title": "野村证券的加密货币交易冻结将员工送上法庭：报告",
@@ -42,7 +51,7 @@
     "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 19:45:13 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 5
   },
   {
     "title": "VanEck 在 GENIUS Act 推出之前加入稳定币储备竞赛",
@@ -51,7 +60,7 @@
     "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 19:09:44 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 6
   },
   {
     "title": "随着芯片股下跌，比特币维持在 4.5 万美元附近，投资者等待美国通胀数据",
@@ -60,7 +69,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 17:15:35 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 7
   },
   {
     "title": "肖洛夫表示，比特币的量子困境可能会将网络一分为二",
@@ -69,7 +78,7 @@
     "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 13:00:00 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 8
   },
   {
     "title": "俄罗斯通过法案 非法加密货币挖矿最高可判处 5 年监禁",
@@ -78,7 +87,7 @@
     "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 12:21:50 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 9
   },
   {
     "title": "银行与加密货币：谁对人工智能和量子威胁更有弹性？",
@@ -87,7 +96,7 @@
     "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 12:01:57 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 10
   },
   {
     "title": "韩国最大的比特币财务公司计划出售其所有比特币",
@@ -96,7 +105,7 @@
     "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 11:40:44 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 11
   },
   {
     "title": "随着美国芯片账单影响亚洲股市下滑，比特币反弹至 4.5 万美元以上",
@@ -105,7 +114,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 10:14:15 +0000",
     "sentiment": "市场",
-    "score": 11
+    "score": 12
   },
   {
     "title": "随着比特币资金流出恢复，以太坊 ETF 连续三天流入",
@@ -113,15 +122,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 22 Dec 2026 09:27:56 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "比特币钱包提供商 Casa 在客户数据泄露后警告网络钓鱼",
-    "original_title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 22 Dec 2026 00:25:54 +0000",
     "sentiment": "市场",
     "score": 13
   }
