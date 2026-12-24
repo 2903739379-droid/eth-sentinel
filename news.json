@@ -4,9 +4,36 @@
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 24 Dec 2026 06:00:00 +0000",
+    "published": "Thu, 24 Dec 2026 13:25:01 +0000",
     "sentiment": "市场",
     "score": 0
+  },
+  {
+    "title": "俄罗斯最大银行Sberbank推出加密货币交易",
+    "original_title": "Russia’s largest bank Sberbank rolls out crypto trading",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 24 Dec 2026 12:24:16 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "美国财政部敲定稳定币国家监管规则",
+    "original_title": "US Treasury finalizes rules for state oversight of stablecoins",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 24 Dec 2026 10:56:22 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "比特币和亚洲股市在中美贸易休战中迎来圣诞欢乐",
+    "original_title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 24 Dec 2026 09:08:08 +0000",
+    "sentiment": "市场",
+    "score": 3
   },
   {
     "title": "超过 70% 的受访韩国银行、经纪商关注稳定币交易",
@@ -15,7 +42,7 @@
     "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 04:27:05 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 4
   },
   {
     "title": "新加坡警方与 Tether 在 6 小时内追回被盗加密货币 380 万美元",
@@ -24,7 +51,7 @@
     "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 02:53:07 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 5
   },
   {
     "title": "加密钱包追踪器 Cielo 将在交易机器人被收购五个月后关闭",
@@ -33,7 +60,7 @@
     "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 19:00:13 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 6
   },
   {
     "title": "泽连斯基签署监管乌克兰加密货币市场的法律，对利润征税",
@@ -42,7 +69,7 @@
     "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 18:08:28 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 7
   },
   {
     "title": "美国通胀加剧加息预期，比特币交易价格接近 4.7 万美元",
@@ -51,16 +78,16 @@
     "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 17:40:18 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 8
   },
   {
-    "title": "OCC 考虑在 GENIUS Act 推出之前放宽稳定币规则",
+    "title": "OCC 考虑在 GENIUS 法案推出之前放宽稳定币规则",
     "original_title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 17:14:51 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 9
   },
   {
     "title": "以太坊开发者支持 PQ Orbit 进行后量子共识升级",
@@ -69,7 +96,7 @@
     "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 12:30:44 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 10
   },
   {
     "title": "今年圣诞节如何在一场快乐的加密货币审讯中幸存下来",
@@ -78,7 +105,7 @@
     "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 11:00:00 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 11
   },
   {
     "title": "比特币在人为量子审查后反弹至 4.9 万美元后回吐涨幅",
@@ -87,7 +114,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 09:38:14 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 12
   },
   {
     "title": "中国再次对比特币挖矿采取行动，这次的目标是钻机生产",
@@ -95,33 +122,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 09:00:17 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "美国立法者敦促加密货币和银行在“无失败使命”中走向后量子",
-    "original_title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 23 Dec 2026 00:55:18 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "加密货币交易所 Paribu 弥补热钱包失窃造成的损失",
-    "original_title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 22 Dec 2026 23:02:28 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "随着加密货币交易放缓，Gemini 扩大预测市场业务",
-    "original_title": "Gemini expands prediction market business as crypto trading slows",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 22 Dec 2026 20:29:20 +0000",
     "sentiment": "市场",
     "score": 13
   }
