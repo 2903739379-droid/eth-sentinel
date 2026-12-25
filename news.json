@@ -1,21 +1,30 @@
 [
   {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 25 Dec 2026 06:00:00 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "今年 6 个最大的加密货币安全问题",
+    "original_title": "6 of the biggest crypto security questions this year",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Fri, 25 Dec 2026 01:49:00 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
     "title": "随着全球紧张局势缓解，比特币逼近 5 万美元，但圣诞节涨势面临风险",
     "original_title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 16:26:00 +0000",
     "sentiment": "市场",
-    "score": 0
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 24 Dec 2026 13:25:01 +0000",
-    "sentiment": "市场",
-    "score": 1
+    "score": 2
   },
   {
     "title": "俄罗斯最大银行Sberbank推出加密货币交易",
@@ -24,7 +33,7 @@
     "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 12:24:16 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 3
   },
   {
     "title": "美国财政部敲定稳定币国家监管规则",
@@ -33,7 +42,7 @@
     "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 10:56:22 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 4
   },
   {
     "title": "比特币和亚洲股市在中美贸易休战中迎来圣诞欢乐",
@@ -42,7 +51,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 09:08:08 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 5
   },
   {
     "title": "超过 70% 的受访韩国银行、经纪商关注稳定币交易",
@@ -51,7 +60,7 @@
     "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 04:27:05 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 6
   },
   {
     "title": "新加坡警方与 Tether 在 6 小时内追回被盗加密货币 380 万美元",
@@ -60,7 +69,7 @@
     "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 24 Dec 2026 02:53:07 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 7
   },
   {
     "title": "加密钱包追踪器 Cielo 将在交易机器人被收购五个月后关闭",
@@ -69,7 +78,7 @@
     "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 19:00:13 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 8
   },
   {
     "title": "泽连斯基签署监管乌克兰加密货币市场的法律，对利润征税",
@@ -78,7 +87,7 @@
     "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 18:08:28 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 9
   },
   {
     "title": "美国通胀加剧加息预期，比特币交易价格接近 4.7 万美元",
@@ -87,7 +96,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 17:40:18 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 10
   },
   {
     "title": "OCC 考虑在 GENIUS Act 推出之前放宽稳定币规则",
@@ -96,7 +105,7 @@
     "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 17:14:51 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 11
   },
   {
     "title": "以太坊开发者支持 PQ Orbit 进行后量子共识升级",
@@ -105,7 +114,7 @@
     "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 12:30:44 +0000",
     "sentiment": "市场",
-    "score": 11
+    "score": 12
   },
   {
     "title": "今年圣诞节如何在一场快乐的加密货币审讯中幸存下来",
@@ -114,6 +123,6 @@
     "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 23 Dec 2026 11:00:00 +0000",
     "sentiment": "市场",
-    "score": 12
+    "score": 13
   }
 ]
