@@ -1,12 +1,57 @@
 [
   {
+    "title": "暂停 52 天后，GOPAX 部分恢复加密货币存款和取款",
+    "original_title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 28 Dec 2026 10:02:14 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "中国警告针对人工智能开发人员的加密挖矿恶意软件",
+    "original_title": "China warns of crypto mining malware targeting AI developers",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 28 Dec 2026 08:33:45 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 28 Dec 2026 06:00:00 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "假日黑客攻击创历史新高，加密货币不再有“圣诞快乐”",
+    "original_title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 28 Dec 2026 04:50:19 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "随着圣诞节涨势再次失去动力，比特币跌至 48.5 万美元",
+    "original_title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 28 Dec 2026 03:28:24 +0000",
+    "sentiment": "市场",
+    "score": 4
+  },
+  {
     "title": "Coinbase 的圣诞节利用，比特币的圣诞老人集会：霍德勒文摘",
     "original_title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 01:41:23 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 5
   },
   {
     "title": "$10B 问题：2026 年之后加密货币安全在哪里？",
@@ -15,7 +60,7 @@
     "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 27 Dec 2026 18:00:00 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 6
   },
   {
     "title": "2026 年政府采用比特币的代价高昂",
@@ -24,7 +69,7 @@
     "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sun, 27 Dec 2026 12:00:00 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 7
   },
   {
     "title": "美国加密货币监管：回顾这一年以及 2027 年的利害关系",
@@ -33,7 +78,7 @@
     "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sat, 26 Dec 2026 18:00:00 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 8
   },
   {
     "title": "欧盟 MiCA 加密货币登记册推出两年后出现裂缝",
@@ -42,7 +87,7 @@
     "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Sat, 26 Dec 2026 12:00:00 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 9
   },
   {
     "title": "Lido 运营商 Launchnodes 因安全漏洞退出以太坊验证器",
@@ -51,7 +96,7 @@
     "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 25 Dec 2026 21:50:46 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 10
   },
   {
     "title": "比特币成为主流，但它能保持革命性吗？",
@@ -60,7 +105,7 @@
     "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 25 Dec 2026 18:00:00 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 11
   },
   {
     "title": "比特币触及 5 万美元，但 Glassnode 警告市场可能尚未触底",
@@ -69,16 +114,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 25 Dec 2026 16:04:58 +0000",
     "sentiment": "市场",
-    "score": 7
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 25 Dec 2026 13:33:38 +0000",
-    "sentiment": "市场",
-    "score": 8
+    "score": 12
   },
   {
     "title": "随着圣诞老人集会的举行，比特币两周内首次突破 5 万美元",
@@ -87,7 +123,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 25 Dec 2026 09:42:25 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 13
   },
   {
     "title": "比特币 ETF 在平安夜吸纳 2.82 亿美元，扭转了每周资金流出的局面",
@@ -96,7 +132,7 @@
     "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 25 Dec 2026 08:44:07 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 14
   },
   {
     "title": "今年 6 个最大的加密货币安全问题",
@@ -104,42 +140,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 25 Dec 2026 01:49:00 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "随着全球紧张局势缓解，比特币逼近 5 万美元，但圣诞节涨势面临风险",
-    "original_title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 24 Dec 2026 16:26:00 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "俄罗斯最大银行Sberbank推出加密货币交易",
-    "original_title": "Russia’s largest bank Sberbank rolls out crypto trading",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 24 Dec 2026 12:24:16 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "美国财政部敲定稳定币国家监管规则",
-    "original_title": "US Treasury finalizes rules for state oversight of stablecoins",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 24 Dec 2026 10:56:22 +0000",
-    "sentiment": "市场",
-    "score": 14
-  },
-  {
-    "title": "比特币和亚洲股市在中美贸易休战中迎来圣诞欢乐",
-    "original_title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 24 Dec 2026 09:08:08 +0000",
     "sentiment": "市场",
     "score": 15
   }
