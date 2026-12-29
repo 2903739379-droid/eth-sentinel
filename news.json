@@ -1,12 +1,39 @@
 [
   {
-    "title": "以太坊 L2 HPP 将关闭主网，迁移到 Base",
+    "title": "Aave 提案旨在加速 4.77 亿美元杠杆 ETH 平仓",
+    "original_title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Tue, 29 Dec 2026 00:20:45 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "这是今天加密货币领域发生的事情",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 28 Dec 2026 21:59:07 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "Aave 批准高达 6300 万美元解决以太坊上的 Kelp 漏洞债务",
+    "original_title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 28 Dec 2026 20:56:12 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "以太坊 L2 HPP 将关闭主网，迁移至 Base",
     "original_title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 19:40:06 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 3
   },
   {
     "title": "黄金面临2013年以来最糟糕的一年，比特币则面临连续年度亏损",
@@ -15,7 +42,7 @@
     "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 19:17:10 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 4
   },
   {
     "title": "美国对古巴的打击令股市承压，比特币维持在 48,500 美元附近",
@@ -24,7 +51,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 16:43:29 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 5
   },
   {
     "title": "战略暂停比特币购买，回购 2.43 亿美元的 STRC 股票",
@@ -33,7 +60,7 @@
     "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 14:17:03 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 6
   },
   {
     "title": "越南向 SCEX 授予首张加密货币交易许可证",
@@ -42,16 +69,7 @@
     "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 13:48:41 +0000",
     "sentiment": "市场",
-    "score": 4
-  },
-  {
-    "title": "这是今天加密货币领域发生的事情",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 28 Dec 2026 13:30:05 +0000",
-    "sentiment": "市场",
-    "score": 5
+    "score": 7
   },
   {
     "title": "韩国计划在 2027 年下半年对加密货币上市进行量子风险检查",
@@ -60,7 +78,7 @@
     "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 13:02:24 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 8
   },
   {
     "title": "加密货币自我托管能否在未来十年生存？",
@@ -69,7 +87,7 @@
     "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 12:00:00 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 9
   },
   {
     "title": "野村同意将加密子公司 Laser Digital 出售给 Marex",
@@ -78,7 +96,7 @@
     "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 11:39:47 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 10
   },
   {
     "title": "古巴罢工给 5 万美元的 BTC 价格前景蒙上阴影：本周比特币需要了解的三件事",
@@ -87,7 +105,7 @@
     "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 10:36:35 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 11
   },
   {
     "title": "暂停 52 天后，GOPAX 部分恢复加密货币存款和取款",
@@ -96,7 +114,7 @@
     "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 10:02:14 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 12
   },
   {
     "title": "中国警告针对人工智能开发人员的加密挖矿恶意软件",
@@ -105,7 +123,7 @@
     "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 08:33:45 +0000",
     "sentiment": "市场",
-    "score": 11
+    "score": 13
   },
   {
     "title": "假日黑客攻击创历史新高，加密货币不再有“圣诞快乐”",
@@ -114,7 +132,7 @@
     "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 04:50:19 +0000",
     "sentiment": "市场",
-    "score": 12
+    "score": 14
   },
   {
     "title": "随着圣诞节涨势再次失去动力，比特币跌至 48.5 万美元",
@@ -123,7 +141,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 03:28:24 +0000",
     "sentiment": "市场",
-    "score": 13
+    "score": 15
   },
   {
     "title": "Coinbase 的圣诞节利用，比特币的圣诞老人集会：霍德勒文摘",
@@ -131,24 +149,6 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Mon, 28 Dec 2026 01:41:23 +0000",
-    "sentiment": "市场",
-    "score": 14
-  },
-  {
-    "title": "$10B 问题：2026 年之后加密货币安全在哪里？",
-    "original_title": "The $10B question: Where is crypto safe after 2026?",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 27 Dec 2026 18:00:00 +0000",
-    "sentiment": "市场",
-    "score": 15
-  },
-  {
-    "title": "2026 年政府采用比特币的代价高昂",
-    "original_title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 27 Dec 2026 12:00:00 +0000",
     "sentiment": "市场",
     "score": 16
   }
