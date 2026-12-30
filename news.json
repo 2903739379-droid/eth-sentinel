@@ -1,155 +1,137 @@
 [
   {
-    "title": "Here’s what happened in crypto today",
+    "title": "这是今天加密货币领域发生的事情",
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 06:00:00 +0000",
+    "published": "Wed, 30 Dec 2026 13:20:30 +0000",
     "sentiment": "市场",
     "score": 0
   },
   {
-    "title": "21Shares to shutter 9 US crypto ETFs in January",
+    "title": "比特币能在僵尸末日中幸存下来吗？大问题",
+    "original_title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 13:03:00 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "Coinbase 高管将另外 10 亿美元的比特币与中本聪联系起来",
+    "original_title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 11:44:23 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "2027 年加密货币可以通过三种方式加深与华尔街的联系",
+    "original_title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 11:00:00 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
+    "title": "随着 5 万美元的突破，Coinbase 和 Binance 上的比特币买家成为焦点",
+    "original_title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 10:25:56 +0000",
+    "sentiment": "市场",
+    "score": 4
+  },
+  {
+    "title": "Bittensor 因涉嫌加密货币漏洞而停止生产区块",
+    "original_title": "Bittensor stops producing blocks amid suspected crypto exploit",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 10:01:06 +0000",
+    "sentiment": "市场",
+    "score": 5
+  },
+  {
+    "title": "关于 1 月 1 日纳税截止日期，欧盟加密货币用户需要了解哪些信息",
+    "original_title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 08:09:35 +0000",
+    "sentiment": "市场",
+    "score": 6
+  },
+  {
+    "title": "21Shares 将于 1 月份关闭 9 只美国加密货币 ETF",
     "original_title": "21Shares to shutter 9 US crypto ETFs in January",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 23:02:40 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 7
   },
   {
-    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+    "title": "策略增持 2,500 BTC，但每股比特币持有量下降 5%",
     "original_title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 22:12:43 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 8
   },
   {
-    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+    "title": "Polygon 稳定币年价值 1T 美元",
     "original_title": "Polygon’s $1T stablecoin year follows shift toward payments",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 22:09:54 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 9
   },
   {
-    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+    "title": "Solana 贷款机构 Save 因人工智能安全风险而被利用后关闭",
     "original_title": "Solana lender Save to shut down after exploit, citing AI security risks",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 21:59:45 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 10
   },
   {
-    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+    "title": "BitMart清算人与创始人因未经授权的加密货币转账发生冲突",
     "original_title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 21:25:13 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 11
   },
   {
-    "title": "Ethereum to pause attester slashing amid AI security concerns",
+    "title": "由于人工智能安全问题，以太坊将暂停证明者削减",
     "original_title": "Ethereum to pause attester slashing amid AI security concerns",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 20:35:54 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 12
   },
   {
-    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+    "title": "阿根廷在经济衰退期间排除了以加密货币支付公民身份的可能性",
     "original_title": "Argentina rules out crypto payments for citizenship amid economic recession",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 19:07:10 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 13
   },
   {
-    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "title": "加密货币交易所巴西比特币因涉嫌 670 万美元黑客攻击而停止运营",
     "original_title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Tue, 29 Dec 2026 17:41:49 +0000",
     "sentiment": "市场",
-    "score": 8
-  },
-  {
-    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-    "original_title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 16:52:31 +0000",
-    "sentiment": "市场",
-    "score": 9
-  },
-  {
-    "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-    "original_title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 15:00:00 +0000",
-    "sentiment": "市场",
-    "score": 10
-  },
-  {
-    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-    "original_title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 13:46:45 +0000",
-    "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-    "original_title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 12:51:46 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-    "original_title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 12:11:54 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-    "original_title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 11:00:20 +0000",
-    "sentiment": "市场",
     "score": 14
-  },
-  {
-    "title": "Crypto’s biggest market winners and losers of 2026",
-    "original_title": "Crypto’s biggest market winners and losers of 2026",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 11:00:00 +0000",
-    "sentiment": "市场",
-    "score": 15
-  },
-  {
-    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-    "original_title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 10:35:56 +0000",
-    "sentiment": "市场",
-    "score": 16
   }
 ]
