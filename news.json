@@ -4,9 +4,36 @@
     "original_title": "Here’s what happened in crypto today",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Thu, 31 Dec 2026 06:00:00 +0000",
+    "published": "Thu, 31 Dec 2026 14:10:18 +0000",
     "sentiment": "市场",
     "score": 0
+  },
+  {
+    "title": "MiCA 陷入僵局，拉脱维亚吸引波兰公司寻求加密货币许可证",
+    "original_title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 31 Dec 2026 12:30:00 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "比特币活跃地址一周内下降 11% 至 2019 年以来最低",
+    "original_title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 31 Dec 2026 10:25:50 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "比特币 ETF 在 2026 年倒数第二个交易日吸引了 5300 万美元的资金流入",
+    "original_title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 31 Dec 2026 08:38:29 +0000",
+    "sentiment": "市场",
+    "score": 3
   },
   {
     "title": "尽管美国国家安全局警告，比特币开发者仍支持 Waystone 妥协",
@@ -15,7 +42,7 @@
     "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 31 Dec 2026 05:09:07 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 4
   },
   {
     "title": "随着 3.5 亿美元的 BTC 空头清算，比特币一度突破 5.1 万美元",
@@ -24,7 +51,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Thu, 31 Dec 2026 02:14:05 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 5
   },
   {
     "title": "美国国家安全局 (NSA) 称加密算法面临人工智能进步的风险",
@@ -33,7 +60,7 @@
     "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 23:26:58 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 6
   },
   {
     "title": "特朗普签署法律禁止战争，对美国预测市场进行死亡押注：报告",
@@ -42,7 +69,7 @@
     "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 22:11:27 +0000",
     "sentiment": "市场",
-    "score": 4
+    "score": 7
   },
   {
     "title": "由于通胀进展停滞，美联储官员提出更大幅度的加息",
@@ -51,7 +78,7 @@
     "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 21:46:13 +0000",
     "sentiment": "市场",
-    "score": 5
+    "score": 8
   },
   {
     "title": "Zcash 接近 1000 美元，尽管加密货币低迷，但仍将连续年度上涨",
@@ -60,7 +87,7 @@
     "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 20:04:25 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 9
   },
   {
     "title": "纽约在《天才法案》推出前全面修改稳定币规则",
@@ -69,7 +96,7 @@
     "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 19:38:27 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 10
   },
   {
     "title": "以太坊研究人员声称人工智能的进步可能会削弱加密钱包的安全性",
@@ -78,7 +105,7 @@
     "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 19:09:45 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 11
   },
   {
     "title": "为什么 Coinbase 可能需要一个新的比特币永续票据清算所",
@@ -87,7 +114,7 @@
     "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 16:21:32 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 12
   },
   {
     "title": "市场等待美联储会议纪要，比特币价格测试 4.9 万美元",
@@ -96,7 +123,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 15:59:01 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 13
   },
   {
     "title": "比特币能在僵尸末日中幸存下来吗？大问题",
@@ -105,7 +132,7 @@
     "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 13:03:00 +0000",
     "sentiment": "市场",
-    "score": 11
+    "score": 14
   },
   {
     "title": "Coinbase 高管将另外 10 亿美元的比特币与中本聪联系起来",
@@ -114,42 +141,6 @@
     "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 11:44:23 +0000",
     "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "2027 年加密货币可以通过三种方式加深与华尔街的联系",
-    "original_title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 11:00:00 +0000",
-    "sentiment": "市场",
-    "score": 13
-  },
-  {
-    "title": "随着 5 万美元的突破，Coinbase 和 Binance 上的比特币买家成为焦点",
-    "original_title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 10:25:56 +0000",
-    "sentiment": "市场",
-    "score": 14
-  },
-  {
-    "title": "Bittensor 因涉嫌加密货币漏洞而停止生产区块",
-    "original_title": "Bittensor stops producing blocks amid suspected crypto exploit",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 10:01:06 +0000",
-    "sentiment": "市场",
     "score": 15
-  },
-  {
-    "title": "关于 1 月 1 日纳税截止日期，欧盟加密货币用户需要了解哪些信息",
-    "original_title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 08:09:35 +0000",
-    "sentiment": "市场",
-    "score": 16
   }
 ]
