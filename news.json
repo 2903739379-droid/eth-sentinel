@@ -1,12 +1,48 @@
 [
   {
+    "title": "US agencies name cryptographic algorithms at risk from AI advances",
+    "original_title": "US agencies name cryptographic algorithms at risk from AI advances",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 23:26:58 +0000",
+    "sentiment": "市场",
+    "score": 0
+  },
+  {
+    "title": "Here’s what happened in crypto today",
+    "original_title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 22:19:54 +0000",
+    "sentiment": "市场",
+    "score": 1
+  },
+  {
+    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+    "original_title": "Trump signs law banning war, death bets on US prediction markets: Report",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 22:11:27 +0000",
+    "sentiment": "市场",
+    "score": 2
+  },
+  {
+    "title": "Fed officials float larger rate hikes as inflation progress stalls",
+    "original_title": "Fed officials float larger rate hikes as inflation progress stalls",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 21:46:13 +0000",
+    "sentiment": "市场",
+    "score": 3
+  },
+  {
     "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
     "original_title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 20:04:25 +0000",
     "sentiment": "市场",
-    "score": 0
+    "score": 4
   },
   {
     "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -15,7 +51,7 @@
     "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 19:38:27 +0000",
     "sentiment": "市场",
-    "score": 1
+    "score": 5
   },
   {
     "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -24,7 +60,7 @@
     "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 19:09:45 +0000",
     "sentiment": "市场",
-    "score": 2
+    "score": 6
   },
   {
     "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
@@ -33,7 +69,7 @@
     "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 16:21:32 +0000",
     "sentiment": "市场",
-    "score": 3
+    "score": 7
   },
   {
     "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
@@ -42,16 +78,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 15:59:01 +0000",
     "sentiment": "市场",
-    "score": 4
-  },
-  {
-    "title": "Here’s what happened in crypto today",
-    "original_title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 13:20:30 +0000",
-    "sentiment": "市场",
-    "score": 5
+    "score": 8
   },
   {
     "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
@@ -60,7 +87,7 @@
     "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 13:03:00 +0000",
     "sentiment": "市场",
-    "score": 6
+    "score": 9
   },
   {
     "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
@@ -69,7 +96,7 @@
     "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 11:44:23 +0000",
     "sentiment": "市场",
-    "score": 7
+    "score": 10
   },
   {
     "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
@@ -78,7 +105,7 @@
     "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 11:00:00 +0000",
     "sentiment": "市场",
-    "score": 8
+    "score": 11
   },
   {
     "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
@@ -87,7 +114,7 @@
     "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 10:25:56 +0000",
     "sentiment": "市场",
-    "score": 9
+    "score": 12
   },
   {
     "title": "Bittensor stops producing blocks amid suspected crypto exploit",
@@ -96,7 +123,7 @@
     "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 10:01:06 +0000",
     "sentiment": "市场",
-    "score": 10
+    "score": 13
   },
   {
     "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
@@ -105,24 +132,6 @@
     "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 08:09:35 +0000",
     "sentiment": "市场",
-    "score": 11
-  },
-  {
-    "title": "21Shares to shutter 9 US crypto ETFs in January",
-    "original_title": "21Shares to shutter 9 US crypto ETFs in January",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 23:02:40 +0000",
-    "sentiment": "市场",
-    "score": 12
-  },
-  {
-    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-    "original_title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Tue, 29 Dec 2026 22:12:43 +0000",
-    "sentiment": "市场",
-    "score": 13
+    "score": 14
   }
 ]
